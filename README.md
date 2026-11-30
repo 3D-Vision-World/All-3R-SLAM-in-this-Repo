@@ -77,7 +77,7 @@
 - Remember, Revisit, Revise: Scaffold Memory for Long-Horizon 3D Geometry, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2610.19674)]
 - Kosmo-GFM: A Production-Ready Geometry Foundation Model, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2611.16840)] [[Website](https://kosmoresearch.github.io/Kosmo-GFM/)] [[Code](https://github.com/KosmoResearch/Kosmo-GFM)]
 - SGAR: Feed-Forward 3D Reconstruction via Sparse Geometry-Guided Attention, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2611.26493)]
-
+- VGGT-µ: Lightweight Relative Pose Regression at Scale, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2611.36151)] [[Website](https://www.davnords.com/vggt-mu)] [[Code](https://github.com/davnords/vggt-mu)]
 
 ## SLAM
 
