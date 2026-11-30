@@ -172,7 +172,9 @@
 - Xtream: An Explicit Metric State for Large-Scale Streaming Reconstruction, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2611.31757)] [[Code](https://github.com/ErnestoLozano/Xtream)] [[Website](https://ernestolozano.github.io/xtream/)]
 - Confidently Lost: Silent Failure and Edge Deployment of Dense Visual SLAM under Photon Starvation, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2611.30173)]
 - ProManO: Beyond Sim(3) for Metric Upgrade of Feed-Forward Geometry with Visual-Inertial Anchors, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2611.34480)] [[Website](https://h0xg.github.io/ProManO/)]
-
+- DV-SLAM: Uncalibrated Monocular 4D VGGT SLAM in Dynamic Environments without External Models, *IROS, 2026*. [[Paper](https://ieeexplore.ieee.org/abstract/document/11777079)]
+- Uni3R-SLAM: Unified Reliability-Guided Reconstruction-Driven Robust SLAM under Sensor Degradation, *IROS, 2026*. [[Paper](https://ieeexplore.ieee.org/abstract/document/11776827)]
+- Accelerating Transformer-Based Monocular SLAM via Geometric Utility Scoring, *IROS, 2026*. [[Paper](https://ieeexplore.ieee.org/abstract/document/11776512)] [[Website](https://lean-gate.github.io/)] [[Code](https://github.com/phai-lab/LeanGate)]
 
 ## Calibration
 - Calib3R: A 3D Foundation Model for Multi-Camera to Robot Calibration and 3D Metric-Scaled Scene Reconstruction, *arXiv 2025*. [[Paper](https://arxiv.org/pdf/2509.08813)]
@@ -187,5 +189,6 @@
 - SpatialLM: Training Large Language Models for Structured Indoor Modeling, *NIPS 2025*. [[Paper](https://arxiv.org/pdf/2506.07491)] [[Website](https://manycore-research.github.io/SpatialLM/)] [[Code](https://github.com/manycore-research/SpatialLM)]
 - SpatialAnt: Autonomous Zero-Shot Robot Navigation via Active Scene Reconstruction and Visual Anticipation, *arXiv 2025*. [[Paper](https://arxiv.org/pdf/2603.26837)] [[Website](https://imnearth.github.io/Spatial-X/)] [[Code](https://github.com/IMNearth/Spatial-X)]
 - Drone-Based Indoor Mapping for Augmented Indoor 3D Modeling Using Neural Simultaneous Localization And Mapping (SLAM), * IEEE International Conference on Consumer Electronics (ICCE) 2026*. [[Paper](https://ieeexplore.ieee.org/abstract/document/11449734/)]
+- PixelLoop: Shortcut Topological Navigation with Pixel-Level Loops, *IROS, 2026*. [[Paper](https://ieeexplore.ieee.org/abstract/document/11777447)]
 
 
