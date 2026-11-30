@@ -78,6 +78,8 @@
 - Kosmo-GFM: A Production-Ready Geometry Foundation Model, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2611.16840)] [[Website](https://kosmoresearch.github.io/Kosmo-GFM/)] [[Code](https://github.com/KosmoResearch/Kosmo-GFM)]
 - SGAR: Feed-Forward 3D Reconstruction via Sparse Geometry-Guided Attention, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2611.26493)]
 - VGGT-µ: Lightweight Relative Pose Regression at Scale, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2611.36151)] [[Website](https://www.davnords.com/vggt-mu)] [[Code](https://github.com/davnords/vggt-mu)]
+- Reconsolidatable Streaming 3D Reconstruction, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2611.36099)] [[Website](https://technology.robbyant.com/lingbot-map-v2)] [[Code](https://github.com/robbyant/lingbot-map-v2)]
+- Entity3R: An End-to-End Entity-Aware Geometric Foundation Model, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2611.35909)] [[Website](https://liujf1226.github.io/Entity3R/)] [[Code](https://github.com/LiuJF1226/Entity3R)]
 
 ## SLAM
 
