@@ -178,6 +178,7 @@
 - Uni3R-SLAM: Unified Reliability-Guided Reconstruction-Driven Robust SLAM under Sensor Degradation, *IROS, 2026*. [[Paper](https://ieeexplore.ieee.org/abstract/document/11776827)]
 - Accelerating Transformer-Based Monocular SLAM via Geometric Utility Scoring, *IROS, 2026*. [[Paper](https://ieeexplore.ieee.org/abstract/document/11776512)] [[Website](https://lean-gate.github.io/)] [[Code](https://github.com/phai-lab/LeanGate)]
 - S3: Semantic Scale Synthesis for Training-Free Metric Depth from Complementary Foundation Models in Monocular 3DGS SLAM, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2611.35174)]
+- AnchorVO: Real-Time Metric-Scale Feed-Forward Visual Localization with Anchored Spatial Memory, *arXiv, 2026*. [[Paper](https://corl2026-memory.github.io/papers/044.pdf)]
 
 ## Calibration
 - Calib3R: A 3D Foundation Model for Multi-Camera to Robot Calibration and 3D Metric-Scaled Scene Reconstruction, *arXiv 2025*. [[Paper](https://arxiv.org/pdf/2509.08813)]
