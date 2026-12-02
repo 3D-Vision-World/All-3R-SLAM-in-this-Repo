@@ -1,4 +1,4 @@
-# 3D Geometric Foundation Models (3R) with SLAM
+# 3D Foundation Models Are Reshaping SLAM
 
 ## Survey Paper
 
