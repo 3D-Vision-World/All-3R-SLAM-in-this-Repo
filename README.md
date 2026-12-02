@@ -82,6 +82,7 @@
 - Entity3R: An End-to-End Entity-Aware Geometric Foundation Model, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2611.35909)] [[Website](https://liujf1226.github.io/Entity3R/)] [[Code](https://github.com/LiuJF1226/Entity3R)]
 - Active Vision Transformers, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2611.39952)] [[Website](https://www.shinjeongkim.com/avit/)] [[Code](https://github.com/nmjfry/active-vision-transformers)]
 - FoundationCov: Making Geometric Foundation Models Probabilistic with Predictive Covariances, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2611.39478)] 
+- Stereo Geometry Transformer, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.01501)] [[Website](https://tomtomtommi.github.io/SGT)] [[Code](https://github.com/TomTomTommi/SGT)]
 
 ## SLAM
 
@@ -182,6 +183,7 @@
 - S3: Semantic Scale Synthesis for Training-Free Metric Depth from Complementary Foundation Models in Monocular 3DGS SLAM, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2611.35174)]
 - AnchorVO: Real-Time Metric-Scale Feed-Forward Visual Localization with Anchored Spatial Memory, *arXiv, 2026*. [[Paper](https://corl2026-memory.github.io/papers/044.pdf)]
 - VGGT-Long++: Optimize Scale, Align Geometry, and Adapt Online for Globally Consistent Long-Sequence 3D Reconstruction, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2611.41137)] [[Code](https://github.com/ruixu15/vggt-long-plus-plus)] [[Website](https://ruixu15.github.io/vggt-long-plus-plus/)]
+- KV-SLAM: Real-Time SLAM via Flexible KV Caching, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.00050)] [[Website](https://booksource1.github.io/kv-slam/)]
 
 ## Calibration
 - Calib3R: A 3D Foundation Model for Multi-Camera to Robot Calibration and 3D Metric-Scaled Scene Reconstruction, *arXiv 2025*. [[Paper](https://arxiv.org/pdf/2509.08813)]
