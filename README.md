@@ -184,6 +184,7 @@
 - AnchorVO: Real-Time Metric-Scale Feed-Forward Visual Localization with Anchored Spatial Memory, *arXiv, 2026*. [[Paper](https://corl2026-memory.github.io/papers/044.pdf)]
 - VGGT-Long++: Optimize Scale, Align Geometry, and Adapt Online for Globally Consistent Long-Sequence 3D Reconstruction, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2611.41137)] [[Code](https://github.com/ruixu15/vggt-long-plus-plus)] [[Website](https://ruixu15.github.io/vggt-long-plus-plus/)]
 - KV-SLAM: Real-Time SLAM via Flexible KV Caching, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.00050)] [[Website](https://booksource1.github.io/kv-slam/)]
+- VIStream: Visual-Inertial Fusion with Streaming 3D Model for Robust Tracking and Dense Reconstruction, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.04142)] [[Website](https://rcl-robotics.github.io/VIStream/)]
 
 ## Calibration
 - Calib3R: A 3D Foundation Model for Multi-Camera to Robot Calibration and 3D Metric-Scaled Scene Reconstruction, *arXiv 2025*. [[Paper](https://arxiv.org/pdf/2509.08813)]
