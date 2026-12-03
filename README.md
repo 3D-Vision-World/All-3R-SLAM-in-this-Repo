@@ -83,6 +83,9 @@
 - Active Vision Transformers, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2611.39952)] [[Website](https://www.shinjeongkim.com/avit/)] [[Code](https://github.com/nmjfry/active-vision-transformers)]
 - FoundationCov: Making Geometric Foundation Models Probabilistic with Predictive Covariances, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2611.39478)] 
 - Stereo Geometry Transformer, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.01501)] [[Website](https://tomtomtommi.github.io/SGT)] [[Code](https://github.com/TomTomTommi/SGT)]
+- GRACE: Generalizable Reconstruction Across Cameras and Environments, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.03061)] [[Website](https://antigravity-tech.github.io/GRACE/)]
+- TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.04347)] [[Website](https://aim-uofa.github.io/TTT-Drive/)] [[Code](https://github.com/aim-uofa/TTT-Drive)]
+- LoP3R: Long Sequence Panoramic 3D Reconstruction, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.04356)] [[Website](https://cvlab-kaist.github.io/LoP3R/)] [[Code](https://github.com/cvlab-kaist/LoP3R)]
 
 ## SLAM
 
