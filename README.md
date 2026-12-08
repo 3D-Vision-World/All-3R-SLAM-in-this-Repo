@@ -86,6 +86,9 @@
 - GRACE: Generalizable Reconstruction Across Cameras and Environments, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.03061)] [[Website](https://antigravity-tech.github.io/GRACE/)]
 - TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.04347)] [[Website](https://aim-uofa.github.io/TTT-Drive/)] [[Code](https://github.com/aim-uofa/TTT-Drive)]
 - LoP3R: Long Sequence Panoramic 3D Reconstruction, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.04356)] [[Website](https://cvlab-kaist.github.io/LoP3R/)] [[Code](https://github.com/cvlab-kaist/LoP3R)]
+- LoopViM: Looped Visual Memory Transformer, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.11715)] [[Website](https://rover-xingyu.github.io/LoopViM/)] [[Code](https://github.com/Inception3D/LoopViM)]
+- Structure-from-Motion by Looping a Feedforward Transformer, *arXiv 2026*. [[Paper](https://facebookresearch.github.io/loopmap/assets/loopmap.pdf)] [[Website](https://facebookresearch.github.io/loopmap/)] [[Code](https://github.com/facebookresearch/loopmap)]
+
 
 ## SLAM
 
