@@ -1,4 +1,4 @@
-# 3D Foundation Models Are Reshaping SLAM
+# 3D Foundation Models Reshape SLAM
 
 ## Survey and Benchmarks Paper
 
