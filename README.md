@@ -194,6 +194,7 @@
 - KV-SLAM: Real-Time SLAM via Flexible KV Caching, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.00050)] [[Website](https://booksource1.github.io/kv-slam/)]
 - VIStream: Visual-Inertial Fusion with Streaming 3D Model for Robust Tracking and Dense Reconstruction, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.04142)] [[Website](https://rcl-robotics.github.io/VIStream/)]
 - SLAM3R-V2: Globally Consistent Dense SLAM from Monocular RGB Videos, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.05911)] [[Code](https://github.com/PKU-VCL-3DV/SLAM3R-V2)]
+- SCALE: Correcting Scale Drift with Contamination-Agnostic Loop Closure in Geometric Foundation-Model SLAM, *AAAI, 2026*. [[Paper](https://arxiv.org/pdf/2612.14392)] [[Code](https://github.com/cjchoe-kr/SCALE)]
 
 
 ## Calibration
